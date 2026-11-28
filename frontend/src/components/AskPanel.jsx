@@ -51,6 +51,9 @@ export default function AskPanel({
         )}
       </div>
       <p>Answers are restricted to the active project and link to the source files.</p>
+      {!hasProject && (
+        <p className="project-required">Add a repository above to get started.</p>
+      )}
       {active && (
         <ol className="conversation" aria-live="polite">
           {turns.map((turn) => (
