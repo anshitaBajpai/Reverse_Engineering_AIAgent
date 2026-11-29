@@ -510,6 +510,14 @@ textarea {
   min-height: 48px;
 }
 
+.tool-card > .project-required {
+  min-height: 0;
+  margin: -8px 0 0;
+  color: var(--brand2);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
 .tool-card > button {
   margin-top: auto;
   width: 100%;
